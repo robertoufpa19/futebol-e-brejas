@@ -1,0 +1,5 @@
+com.example.sorteiofutebolebreja.test.app-core-1.7.0-0 C:\Users\rober\.gradle\caches\transforms-4\ab5f7a1f8b98fffe2a6ca6c2600674cf\transformed\core-1.7.0\res
+com.example.sorteiofutebolebreja.test.app-androidTest-1 C:\Users\rober\AndroidStudioProjects\SorteioFuteboleBreja\app\build\generated\res\resValues\androidTest\debug
+com.example.sorteiofutebolebreja.test.app-mergeDebugAndroidTestResources-2 C:\Users\rober\AndroidStudioProjects\SorteioFuteboleBreja\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.sorteiofutebolebreja.test.app-mergeDebugAndroidTestResources-3 C:\Users\rober\AndroidStudioProjects\SorteioFuteboleBreja\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.sorteiofutebolebreja.test.app-debugAndroidTest-4 C:\Users\rober\AndroidStudioProjects\SorteioFuteboleBreja\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".SortearTimeActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:paddingBottom="10dp"
+                android:text="Sorteio de Times\nFutebol e Breja "
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editJogadores"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Cole aqui a lista de jogadores..."
+                android:gravity="top|start"
+                android:background="@drawable/fundo_caixa_texto"
+                android:padding="10dp"
+                android:textColor="@color/black"
+                android:textColorHint="#807878"
+                android:inputType="textMultiLine"
+                android:textSize="14sp"  />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:text="Goleiros:" />
+
+            <EditText
+                android:id="@+id/editGoleiro1"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:gravity="top|start"
+                android:background="@drawable/fundo_caixa_texto"
+                android:padding="10dp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:textColorHint="#807878"
+                android:inputType="textMultiLine"
+                android:textSize="14sp"
+                android:hint="Nome do Goleiro 1" />
+
+            <EditText
+                android:id="@+id/editGoleiro2"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:gravity="top|start"
+                android:background="@drawable/fundo_caixa_texto"
+                android:padding="10dp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:textColorHint="#807878"
+                android:inputType="textMultiLine"
+                android:textSize="14sp"
+                android:hint="Nome do Goleiro 2" />
+
+            <Button
+                android:id="@+id/btnSortear"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_gravity="center"
+                android:backgroundTint="#FF7448"
+                android:text="Sortear Times" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

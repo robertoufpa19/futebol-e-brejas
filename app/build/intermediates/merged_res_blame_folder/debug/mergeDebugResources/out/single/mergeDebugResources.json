@@ -1,0 +1,166 @@
+[
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-mdpi_ic_launcher_fut_breja_foreground.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-mdpi\\ic_launcher_fut_breja_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\drawable_logofutebolbreja.png.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\drawable\\logofutebolbreja.png"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-hdpi_ic_launcher_fut_breja_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-hdpi\\ic_launcher_fut_breja_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxhdpi_ic_launcher_fut_breja_foreground.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxhdpi\\ic_launcher_fut_breja_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-mdpi_ic_launcher_fut_breja_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-mdpi\\ic_launcher_fut_breja_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-anydpi-v26_ic_launcher_fut_breja.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-anydpi-v26\\ic_launcher_fut_breja.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-mdpi_ic_launcher_fut_breja.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-mdpi\\ic_launcher_fut_breja.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\layout_activity_sortear_jogador.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\layout\\activity_sortear_jogador.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxhdpi_ic_launcher_fut_breja_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxhdpi\\ic_launcher_fut_breja_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\layout_activity_sortear_time.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\layout\\activity_sortear_time.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\layout_activity_resultado.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\layout\\activity_resultado.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xhdpi_ic_launcher_fut_breja.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xhdpi\\ic_launcher_fut_breja.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xhdpi_ic_launcher_fut_breja_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xhdpi\\ic_launcher_fut_breja_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxxhdpi_ic_launcher_fut_breja_foreground.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_fut_breja_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.sorteiofutebolebreja.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.example.sorteiofutebolebreja.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-anydpi-v26_ic_launcher_fut_breja_round.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-anydpi-v26\\ic_launcher_fut_breja_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-hdpi_ic_launcher_fut_breja.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-hdpi\\ic_launcher_fut_breja.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-anydpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxhdpi_ic_launcher_fut_breja.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxhdpi\\ic_launcher_fut_breja.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-anydpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xhdpi_ic_launcher_fut_breja_foreground.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xhdpi\\ic_launcher_fut_breja_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxxhdpi_ic_launcher_fut_breja_round.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_fut_breja_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-hdpi_ic_launcher_fut_breja_foreground.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-hdpi\\ic_launcher_fut_breja_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\drawable_fundo_caixa_texto.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\drawable\\fundo_caixa_texto.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-debug-33:\\mipmap-xxxhdpi_ic_launcher_fut_breja.webp.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.7\\com.example.sorteiofutebolebreja.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_fut_breja.webp"
+    }
+]
